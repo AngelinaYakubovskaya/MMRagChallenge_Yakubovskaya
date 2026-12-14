@@ -1,0 +1,23 @@
+{
+  "questions": 100,
+  "device": "cpu",
+  "config": {
+    "use_dense": true,
+    "use_bm25": true,
+    "rerank": true,
+    "rrf_k": 60,
+    "ref_boost": 5.0,
+    "top_candidates": 20,
+    "ce_weight": 0.3,
+    "rerank_model": "BAAI/bge-reranker-large"
+  },
+  "load_seconds": 12.4,
+  "search_ms_total": 2103539.5,
+  "search_ms_mean": 21035.4,
+  "p95_ms": 22718.8,
+  "rerank_pairs": 1946,
+  "peak_vram_mib": 0.0,
+  "peak_rss_mib": 4984.3,
+  "index_bytes": 6716463,
+  "index_seconds": 762.18
+}

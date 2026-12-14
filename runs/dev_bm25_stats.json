@@ -1,0 +1,23 @@
+{
+  "questions": 40,
+  "device": "cpu",
+  "config": {
+    "use_dense": false,
+    "use_bm25": true,
+    "rerank": false,
+    "rrf_k": 60,
+    "ref_boost": 0.0,
+    "top_candidates": 20,
+    "ce_weight": 0.3,
+    "rerank_model": null
+  },
+  "load_seconds": 0.19,
+  "search_ms_total": 95.1,
+  "search_ms_mean": 2.4,
+  "p95_ms": 4.7,
+  "rerank_pairs": 0,
+  "peak_vram_mib": 0.0,
+  "peak_rss_mib": 78.7,
+  "index_bytes": 6716463,
+  "index_seconds": 762.18
+}
