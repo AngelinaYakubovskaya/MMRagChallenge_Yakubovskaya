@@ -15,8 +15,8 @@
 | `runs/*_stats.json` | время поиска, P95, память, размер индекса |
 
 В репозиторий **не входят**:
-- папка `data/` (927 страниц, вопросы dev/test, изображения) — это данные задания
-  (из репозитория курса https://github.com/spbuiinod2026/MMRagChallenge),
+- папка `data/` (927 страниц, вопросы dev/test, изображения) - это данные задания
+  (из репозитория задания https://github.com/spbuiinod2026/MMRagChallenge),
   должны лежать рядом с `solution.py` (пути в коде: `data/pages.jsonl`,
   `data/dev.jsonl`, `data/test.jsonl`);
 - `runs/index/` — построенный индекс; он **создаётся командой `index`** (см. ниже)
